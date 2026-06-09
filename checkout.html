@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Checkout</h1>
+    <a href="index.html"><button>Back to Store</button></a>
+  </header>
+
+  <section class="checkout">
+    <h2>Customer Information</h2>
+
+    <form id="checkoutForm" action="" method="">
+      <input type="text" id="fullName" name="name" placeholder="Full Name" required />
+      <input type="email" id="email" name="email" placeholder="Email Address" required />
+      <input type="text" id="address" name="address" placeholder="Shipping Address" required />
+      <input type="text" id="city" name="city" placeholder="City" required />
+      <input type="text" id="zip" name="zip" placeholder="ZIP Code" required />
+
+      <h3>Order Summary</h3>
+      <div id="orderSummary"></div>
+
+      <h2>Total: $<span id="orderTotal">0.00</span></h2>
+
+      <button type="submit">Place Order</button>
+    </form>
+
+    <div id="orderMessage"></div>
+  </section>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

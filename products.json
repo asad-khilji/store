@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 59.99,
+    "image": "https://via.placeholder.com/200",
+    "description": "Comfortable Bluetooth headphones"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 89.99,
+    "image": "https://via.placeholder.com/200",
+    "description": "Fitness and notification smartwatch"
+  },
+  {
+    "id": 3,
+    "name": "Laptop Bag",
+    "price": 39.99,
+    "image": "https://via.placeholder.com/200",
+    "description": "Durable everyday laptop bag"
+  }
+]
